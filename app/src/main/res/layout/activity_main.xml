@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#FFF9FF">
+
+    <ImageView
+        android:layout_width="131dp"
+        android:layout_height="124dp"
+        android:src="@drawable/logo" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ZooPedia"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:fontFamily="serif"
+        android:textColor="@color/abuGelap"
+        android:layout_marginBottom="32dp"/>
+
+    <EditText
+        android:id="@+id/etUserLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Username"
+        android:background="@null"
+        android:layout_marginEnd="20dp"
+        android:layout_marginStart="20dp"/>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/gray" android:layout_marginEnd="20dp"
+        android:layout_marginStart="20dp" />
+
+    <EditText
+        android:id="@+id/etPassLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:background="@null"
+        android:paddingTop="16dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginStart="20dp"/>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/gray" android:layout_marginEnd="20dp"
+        android:layout_marginStart="20dp" />
+
+    <Button
+        android:id="@+id/btnMasuk"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:text="MASUK"
+        android:backgroundTint="#6750A4"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="32dp"
+        android:shape="ring" />
+
+    <TextView
+        android:id="@+id/btnReg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Belum punya akun? Daftar sekarang"
+        android:textSize="12sp"
+        android:layout_marginTop="24dp"
+        android:clickable="true"
+        android:focusable="true" />
+</LinearLayout>
